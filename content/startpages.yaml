@@ -15,17 +15,6 @@
             ico: <i class="fa-solid fa-robot"></i>
             lbl: Claude
             url: https://claude.ai/new
-      - name: Media
-        rows:
-          - !Link
-            ico: <i class="fa-brands fa-youtube"></i>
-            lbl: YouTube
-            url: https://www.youtube.com
-          - !Link
-            ico: <i class="fa-brands fa-reddit-alien"></i>
-            lbl: Reddit
-            url: https://www.reddit.com
-    - categories:
       - name: Programming
         rows:
           - !Link
@@ -40,6 +29,17 @@
             ico: <i class="fa-regular fa-keyboard"></i>
             lbl: MonkeyType
             url: https://monkeytype.com/
+    - categories:
+      - name: Media
+        rows:
+          - !Link
+            ico: <i class="fa-brands fa-youtube"></i>
+            lbl: YouTube
+            url: https://www.youtube.com
+          - !Link
+            ico: <i class="fa-brands fa-reddit-alien"></i>
+            lbl: Reddit
+            url: https://www.reddit.com
       - name: Reference Manuals
         rows:
           - !Link
@@ -51,16 +51,6 @@
             lbl: NixOS Manual
             url: https://nixos.org/learn/
     - categories:
-      - name: Linux
-        rows:
-          - !Link
-            ico: <i class="fa-solid fa-atom"></i>
-            lbl: ProtonDB
-            url: https://www.protondb.com/
-          - !Link
-            ico: <i class="fa-regular fa-image"></i>
-            lbl: Wallpaper Flare
-            url: https://www.wallpaperflare.com/
       - name: Glyphs
         rows:
           - !Link
@@ -71,6 +61,16 @@
             ico: <i class="fa-solid fa-font"></i>
             lbl: Font Awesome
             url: https://fontawesome.com/search
+      - name: Linux
+        rows:
+          - !Link
+            ico: <i class="fa-solid fa-atom"></i>
+            lbl: ProtonDB
+            url: https://www.protondb.com/
+          - !Link
+            ico: <i class="fa-regular fa-image"></i>
+            lbl: Wallpaper Flare
+            url: https://www.wallpaperflare.com/
     - categories:
       - name: Stores
         rows:
